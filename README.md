@@ -5,8 +5,7 @@ reply grounded in how AmazonHelp has historically resolved similar issues,
 and decides whether to auto-handle or escalate to a human -- with a stated
 reason for every decision.
 
-Built for the Hiver SDE Intern take-home assignment.
-
+Built as a take-home project on AI-assisted customer support
 **Headline results** (154-example hand-labeled golden set): 77.3% intent
 accuracy, 85.5% escalation precision, 76.8% escalation recall, vs. 14.3% /
 44.8% / 100% for a trivial always-escalate baseline. See `report.md` for the
